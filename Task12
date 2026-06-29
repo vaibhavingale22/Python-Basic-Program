@@ -248,7 +248,7 @@ except Exception:
     print("Error")    '''
 
 
-# Q8 
+'''#Q8 
 
 # Employee class
 class Employee:
@@ -282,4 +282,28 @@ for i in range(3):
 
 # Display all employees
 for emp in employees.values():
-    emp.show_details()    
+    emp.show_details()    '''
+
+
+#9
+
+import math
+
+try:
+    # Take sentence
+    sentence = input("Enter Sentence: ")
+
+    # Convert sentence to set
+    words = set(sentence.split())
+
+    # Print sorted unique words
+    print("Unique Words:", sorted(words))
+
+    # Find total unique words
+    total = len(words)
+
+    # Print power of 2
+    print("Power:", math.pow(total, 2))
+
+except Exception:
+    print("Error")    
