@@ -1,4 +1,4 @@
-#1
+'''#2
 # Function to analyze string
 def analyze_string(s):
 
@@ -34,4 +34,44 @@ def analyze_string(s):
 text = input("Enter a string: ")
 
 # Call function
-analyze_string(text)
+analyze_string(text)'''
+
+
+#3
+
+# Function to manage marks
+def manage_marks():
+
+    # Empty list
+    marks = []
+
+    try:
+        # Take 5 subject marks
+        for i in range(5):
+            mark = float(input("Enter mark: "))
+            marks.append(mark)
+
+        # Print marks
+        print("Marks:", marks)
+
+        # Calculate average
+        average = sum(marks) / len(marks)
+        print("Average:", average)
+
+        # Print highest mark
+        print("Highest:", max(marks))
+
+        # Print lowest mark
+        print("Lowest:", min(marks))
+
+        # Sort list in descending order
+        marks.sort(reverse=True)
+        print("Descending Order:", marks)
+
+    # Handle invalid input
+    except ValueError:
+        print("Please enter numbers only")
+
+
+# Call function
+manage_marks()
