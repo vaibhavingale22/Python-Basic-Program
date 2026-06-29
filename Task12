@@ -130,7 +130,7 @@ for i in range(5):
 # Display details
 s1.display_info()'''
 
-#5
+'''#5
 # Function for student database
 def student_database():
 
@@ -194,4 +194,33 @@ def student_database():
 
 
 # Call function
-student_database()
+student_database()'''
+
+
+# Q6 
+
+import random
+import math
+
+try:
+    # Store unique numbers
+    numbers = set()
+
+    # Take 10 numbers
+    for i in range(5):
+        numbers.add(int(input("Enter Number: ")))
+
+    # Convert set to tuple
+    t = tuple(numbers)
+
+    # Print tuple
+    print("Tuple:", t)
+
+    # Print 3 random numbers
+    print("Random:", random.sample(t, 3))
+
+    # Print square root of sum
+    print("Square Root:", math.sqrt(sum(t)))
+
+except ValueError:
+    print("Enter numbers only")
