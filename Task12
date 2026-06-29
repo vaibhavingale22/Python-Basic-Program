@@ -285,7 +285,7 @@ for emp in employees.values():
     emp.show_details()    '''
 
 
-#9
+'''#9
 
 import math
 
@@ -306,4 +306,61 @@ try:
     print("Power:", math.pow(total, 2))
 
 except Exception:
-    print("Error")    
+    print("Error")    '''
+
+#10
+
+
+import math
+import random
+
+# Empty dictionary
+history = {}
+
+while True:
+
+    # Menu
+    print("\n1. Arithmetic")
+    print("2. Square Root")
+    print("3. Random Number")
+    print("4. View History")
+    print("5. Exit")
+
+    choice = input("Enter Choice: ")
+
+    try:
+        # Arithmetic
+        if choice == "1":
+            a = float(input("Enter First Number: "))
+            b = float(input("Enter Second Number: "))
+            result = a + b
+            print("Answer:", result)
+            history["Addition"] = result
+
+        # Scientific calculation
+        elif choice == "2":
+            num = float(input("Enter Number: "))
+            result = math.sqrt(num)
+            print("Square Root:", result)
+            history["Square Root"] = result
+
+        # Random number
+        elif choice == "3":
+            result = random.randint(1, 100)
+            print("Random Number:", result)
+            history["Random"] = result
+
+        # View history
+        elif choice == "4":
+            print(history)
+
+        # Exit
+        elif choice == "5":
+            print("Thank You")
+            break
+
+        else:
+            print("Invalid Choice")
+
+    except Exception:
+        print("Error")
