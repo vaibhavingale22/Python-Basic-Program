@@ -1,0 +1,37 @@
+#1
+# Function to analyze string
+def analyze_string(s):
+
+    # Check empty string
+    if s == "":
+        print("String is empty")
+        return
+
+    # Print string length
+    print("Length :", len(s))
+
+    # Print reverse string
+    print("Reverse :", s[::-1])
+
+    # Count vowels
+    count = 0
+    vowels = "aeiou"
+
+    for ch in s.lower():
+        if ch in vowels:
+            count += 1
+
+    print("Vowel Count :", count)
+
+    # Print positive and negative index
+    print("\nCharacter Index")
+
+    for i in range(len(s)):
+        print("Positive:", i, "Negative:", i-len(s), "Character:", s[i])
+
+
+# Take input from user
+text = input("Enter a string: ")
+
+# Call function
+analyze_string(text)
